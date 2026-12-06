@@ -10,7 +10,7 @@ Designed with interactive **Year** and **Month** slicers, it enables users to ex
 
 ## Dashboard Preview
 
-![Decathlon Sales & Customer Analytics Dashboard](dashboard%20Dashboard.png)
+![Decathlon Sales & Customer Analytics Dashboard](Decathlon%20Dashboard.png)
 
 ---
 
@@ -27,7 +27,6 @@ Designed with interactive **Year** and **Month** slicers, it enables users to ex
 ## Excel Techniques & Features Used
 
 - **Power Query (ETL):** Automated data cleaning, standardization, and transformation of raw transactional records.
-- **Dynamic Formulas & Lookups:** Used `XLOOKUP`, `SUMIFS`, `COUNTIFS`, and the `IMAGE` function to dynamically update rankings, metrics, and sports category visuals.
 - **Custom Number Formatting:** Applied Indian currency formatting (₹ in Cr, L, and K) and conditional directional arrows (▲ / ▼) for YoY performance tracking.
 - **Interactive Controls & Visual Design:** Integrated slicers, sparklines, and custom KPI cards into a cohesive blue-themed dashboard.
 
@@ -36,7 +35,7 @@ Designed with interactive **Year** and **Month** slicers, it enables users to ex
 ## Repository Contents
 
 - `Decathlon_Dashboard.xlsx` – Complete Excel workbook containing raw data, Power Query transformations, dynamic calculation tables, and the interactive dashboard.
-- `dashboard Dashboard.png` – High-resolution dashboard preview image.
+- `Decathlon Dashboard.png` – High-resolution dashboard preview image.
 - `README.md` – Project documentation.
 
 ---
@@ -44,7 +43,7 @@ Designed with interactive **Year** and **Month** slicers, it enables users to ex
 ## How to Use This Project
 
 1. **Download the Workbook:** Open `Decathlon_Dashboard.xlsx` in the repository and select Download raw file.
-2. **Open in Excel:** Use Microsoft Excel (Microsoft 365 / Excel 2021+) for support of functions such as `XLOOKUP` and `IMAGE`.
+2. **Open in Excel:** Use Microsoft Excel (Microsoft 365 / Excel 2021+) for support of functions such as  `IMAGE`.
 3. **Enable Content:** Enable workbook content if prompted.
 4. **Interact with Slicers:** Select any Year or Month to explore sales performance, KPIs, monthly trends, sports rankings, and charts.
 
